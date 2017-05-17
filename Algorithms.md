@@ -5,7 +5,7 @@ There are three main algorithms we used in our project.
 
 We will introduce them one by one.
 
-## Polar Sort
+## Angular Sort
 
 * Reference/12-duality.pdf P31
 * Reference/ln11.pdf Subsection 11.2
