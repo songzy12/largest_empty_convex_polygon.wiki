@@ -21,6 +21,6 @@ The project structure is organized as follows:
 
 ### DCEL
 
-All the things about DCEL stucture, only used in part 1. (with some variables useful for other 2 parts)
+All the things about DCEL stucture, only used in part 1. (with some variables for other 2 parts)
 
 **Note**: lecp.h is where paint.h and lecp_doc.h connected.
