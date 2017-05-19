@@ -4,9 +4,11 @@ The project structure is organized as follows:
 * Reference: papers, lecture notes, ppts about this topic.
 * Test: console unit test code to verify our implementation.
 
-## src
+## Src
 
 * main.cpp: the main file
+
+### LECP
 
 * lecp.h: connect the slots with ui parts (QMainWindow)
 * paint.h: all the paint events (QWidget)
@@ -14,12 +16,11 @@ The project structure is organized as follows:
     * PaintEdge(Point*, Point*):
     * PaintMesh(Mesh*):
     * PaintChain(vector<Vertex*>):
-* lecp_doc.h: store the polygon, visibility graphs, convex chains
-* polygon.h: the user side polygon
+* lecp_doc.h: store the points, star polygons, visibility graphs, convex chains
+* polygon.h: for a single polygon, implement the three core methods
+
+### DCEL
+
+All the things about DCEL stucture, only used in part 1. (with some variables useful for other 2 parts)
 
 **Note**: lecp.h is where paint.h and lecp_doc.h connected.
-  
-* UI: deal with user input, output
-* DCEL: all the things about DCEL structure
-* LECP: all the things about the three algorithms
-
